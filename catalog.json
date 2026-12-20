@@ -871,6 +871,13 @@
       "kind": "collection",
       "description": "Light and dark themes, with an agent skill to create themes.",
       "url": "https://github.com/gerardthehuman/t3-code-themes"
+    },
+    {
+      "name": "Moonlit Timberline",
+      "repo": "ArcticSlayy/moonlit-timberline",
+      "kind": "theme",
+      "description": "An animated snowy night valley with a cabin campfire, deer and a passing train. High contrast, low idle cost.",
+      "url": "https://github.com/ArcticSlayy/moonlit-timberline"
     }
   ]
 }

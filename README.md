@@ -80,6 +80,7 @@ Found by a GitHub search on 2026-11-14. Repositories with a license that allows 
 - [Liquid glass themes](https://github.com/LuiiHer/t3code-themes): Gradient themes in a liquid-glass style.
 - [soya-miruku themes](https://github.com/soya-miruku/t3code-themes): Light and dark themes.
 - [gerardthehuman themes](https://github.com/gerardthehuman/t3-code-themes): Light and dark themes, with an agent skill to create themes.
+- [Moonlit Timberline](https://github.com/ArcticSlayy/moonlit-timberline): An animated snowy night valley with a cabin campfire, deer and a passing train. High contrast, low idle cost.
 <!-- /catalog:elsewhere -->
 
 ## License and credit

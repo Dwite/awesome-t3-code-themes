@@ -8,5 +8,6 @@
   { "name": "Omarchy themes", "repo": "rblalock/t3code-omarchy-themes", "kind": "collection", "description": "Omarchy themes." },
   { "name": "Liquid glass themes", "repo": "LuiiHer/t3code-themes", "kind": "collection", "description": "Gradient themes in a liquid-glass style." },
   { "name": "soya-miruku themes", "repo": "soya-miruku/t3code-themes", "kind": "collection", "description": "Light and dark themes." },
-  { "name": "gerardthehuman themes", "repo": "gerardthehuman/t3-code-themes", "kind": "collection", "description": "Light and dark themes, with an agent skill to create themes." }
+  { "name": "gerardthehuman themes", "repo": "gerardthehuman/t3-code-themes", "kind": "collection", "description": "Light and dark themes, with an agent skill to create themes." },
+  { "name": "Moonlit Timberline", "repo": "ArcticSlayy/moonlit-timberline", "kind": "theme", "description": "An animated snowy night valley with a cabin campfire, deer and a passing train. High contrast, low idle cost." }
 ]
