@@ -5,6 +5,7 @@
   { "name": "Dracula palette", "repo": "ItriIbouanane/dracula-theme-t3code", "kind": "theme", "description": "A Dracula-palette theme." },
   { "name": "Poimandres", "repo": "gsimone/poimandres-t3code", "kind": "theme", "description": "The Poimandres theme." },
   { "name": "Catppuccin", "repo": "celeroncoder/t3code-catppuccin-theme", "kind": "theme", "description": "Catppuccin Mocha and Latte." },
+  { "name": "BolaLabs", "repo": "brunobola-portfolio/bolalabs-theme", "kind": "theme", "description": "Navy and slate, with colour only for thread state, usage limits and the context window. Dark and light." },
   { "name": "Omarchy themes", "repo": "rblalock/t3code-omarchy-themes", "kind": "collection", "description": "Omarchy themes." },
   { "name": "Liquid glass themes", "repo": "LuiiHer/t3code-themes", "kind": "collection", "description": "Gradient themes in a liquid-glass style." },
   { "name": "soya-miruku themes", "repo": "soya-miruku/t3code-themes", "kind": "collection", "description": "Light and dark themes." },

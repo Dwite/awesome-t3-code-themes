@@ -845,6 +845,13 @@
       "url": "https://github.com/celeroncoder/t3code-catppuccin-theme"
     },
     {
+      "name": "BolaLabs",
+      "repo": "brunobola-portfolio/bolalabs-theme",
+      "kind": "theme",
+      "description": "Navy and slate, with colour only for thread state, usage limits and the context window. Dark and light.",
+      "url": "https://github.com/brunobola-portfolio/bolalabs-theme"
+    },
+    {
       "name": "Omarchy themes",
       "repo": "rblalock/t3code-omarchy-themes",
       "kind": "collection",
