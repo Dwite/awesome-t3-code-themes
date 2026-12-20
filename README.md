@@ -76,6 +76,7 @@ Found by a GitHub search on 2026-11-14. Repositories with a license that allows 
 - [Dracula palette](https://github.com/ItriIbouanane/dracula-theme-t3code): A Dracula-palette theme.
 - [Poimandres](https://github.com/gsimone/poimandres-t3code): The Poimandres theme.
 - [Catppuccin](https://github.com/celeroncoder/t3code-catppuccin-theme): Catppuccin Mocha and Latte.
+- [BolaLabs](https://github.com/brunobola-portfolio/bolalabs-theme): Navy and slate, with colour only for thread state, usage limits and the context window. Dark and light.
 - [Omarchy themes](https://github.com/rblalock/t3code-omarchy-themes): Omarchy themes.
 - [Liquid glass themes](https://github.com/LuiiHer/t3code-themes): Gradient themes in a liquid-glass style.
 - [soya-miruku themes](https://github.com/soya-miruku/t3code-themes): Light and dark themes.
